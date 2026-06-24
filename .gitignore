@@ -1,0 +1,10 @@
+node_modules/
+dist/
+playwright-report/
+test-results/
+
+# Sessão de autenticação — nunca commitar
+playwright/.auth/
+
+# Variáveis de ambiente — nunca commitar
+.env
